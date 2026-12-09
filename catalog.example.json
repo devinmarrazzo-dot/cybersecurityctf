@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "gameId": "super-mario-world",
+      "packageId": "hd-sprites",
+      "version": "1.2.0",
+      "name": "HD sprites",
+      "description": "Sharper player sprites. Both players should install it.",
+      "required": true,
+      "audience": "everyone",
+      "enabled": true,
+      "minLauncher": "0.3.0-preview.7",
+      "installKind": "zip",
+      "installRoot": "game",
+      "target": "mods",
+      "stripRoot": true,
+      "overwrite": "replace",
+      "launch": "managed",
+      "cipherSha256": "<written by the encrypter>",
+      "cipherBytes": 0,
+      "plainSha256": "<written by the encrypter>",
+      "plainBytes": 0,
+      "nonce": "<written by the encrypter>",
+      "tag": "<written by the encrypter>"
+    },
+    {
+      "gameId": "yoshis-island",
+      "packageId": "music-pack",
+      "version": "1.0.0",
+      "name": "Music pack",
+      "description": "Optional soundtrack file, copied as-is.",
+      "required": false,
+      "installKind": "copy",
+      "installRoot": "expansions",
+      "target": "music/pack.dat",
+      "cipherSha256": "<written by the encrypter>",
+      "cipherBytes": 0,
+      "plainSha256": "<written by the encrypter>",
+      "plainBytes": 0,
+      "nonce": "<written by the encrypter>",
+      "tag": "<written by the encrypter>"
+    },
+    {
+      "gameId": "yoshis-island",
+      "packageId": "level-hack",
+      "version": "1.0.0",
+      "name": "Level hack",
+      "description": "A BPS patch applied to each player's own clean ROM.",
+      "installKind": "bps-patch",
+      "installRoot": "expansions",
+      "target": "patched/level-hack.sfc",
+      "baseSha256": "9b4957466798bbdb5b43a450bbb60b2591ae81d95b891430f62d53ca62e8bc7b",
+      "cipherSha256": "<written by the encrypter>",
+      "cipherBytes": 0,
+      "plainSha256": "<written by the encrypter>",
+      "plainBytes": 0,
+      "nonce": "<written by the encrypter>",
+      "tag": "<written by the encrypter>"
+    }
+  ]
+}

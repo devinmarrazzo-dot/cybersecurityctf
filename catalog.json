@@ -1,4 +1,26 @@
 {
   "schemaVersion": 1,
-  "packages": []
+  "packages": [
+    {
+      "gameId": "yoshis-island",
+      "packageId": "test-old-launcher",
+      "version": "1.0.0",
+      "name": "Test package (old launcher)",
+      "description": "Test download. Unpacks the old YoshiCoopClient launcher into the SplitSync downloads folder. Safe to remove.",
+      "required": false,
+      "audience": "owner",
+      "installKind": "zip",
+      "installRoot": "expansions",
+      "target": "test/old-launcher",
+      "launch": "managed",
+      "stripRoot": true,
+      "overwrite": "replace",
+      "cipherSha256": "dc51e0bfef543ee7bb7c9b2605f27b110ae5110525d787d24f5323ca56955f35",
+      "cipherBytes": 11813525,
+      "plainSha256": "81880291f4b43b11fc781259032bf93da54911f10d1a84c5b3eaf3768d304b07",
+      "plainBytes": 11813525,
+      "nonce": "e1891c85243537e3c883cca6",
+      "tag": "7e007fd8908c71bfc3f6a42fd2d9f060"
+    }
+  ]
 }
